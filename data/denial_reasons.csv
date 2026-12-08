@@ -1,0 +1,7 @@
+denial_reason_id,denial_reason,root_cause_area
+D01,Missing or invalid patient information,Front desk / registration
+D02,Service not covered,Eligibility
+D03,Prior authorisation missing,Authorisation
+D04,Duplicate claim,Billing
+D05,Incorrect procedure code,Coding
+D06,Claim filed after deadline,Billing
